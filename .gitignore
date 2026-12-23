@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+# Local transfer state: contains your OAuth token. Never commit it.
+transfer-state/
+client_secret*.json
